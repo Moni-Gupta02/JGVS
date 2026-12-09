@@ -30,14 +30,16 @@
 }
 
 .reg-banner__badge {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   font-size: 0.6875rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   background: var(--color-accent);
   color: var(--color-white);
-  padding: 3px 10px;
+  padding: 4px 12px;
   border-radius: var(--radius-full);
   margin-bottom: var(--space-xs);
 }
@@ -71,6 +73,9 @@
 }
 
 .about-card__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   font-family: var(--font-sans);
   font-size: 1.125rem;
   font-weight: 700;
@@ -101,10 +106,30 @@
 
 .value-item {
   text-align: center;
-  padding: var(--space-md);
+  padding: var(--space-lg) var(--space-md);
   background: var(--color-white);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border-light);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.value-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.value-item__icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto var(--space-sm);
+  border-radius: 50%;
+  background: rgba(76, 175, 80, 0.12);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(76, 175, 80, 0.25);
 }
 
 .value-item h4 {
@@ -112,7 +137,7 @@
   font-size: 0.9375rem;
   font-weight: 700;
   color: var(--color-accent);
-  margin-bottom: var(--space-sm);
+  margin-bottom: var(--space-xs);
 }
 
 .value-item p {
@@ -208,7 +233,9 @@
 }
 
 .timeline-step__tag {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   align-self: flex-start;
   font-size: 0.6875rem;
   font-weight: 700;
@@ -216,7 +243,7 @@
   letter-spacing: 0.04em;
   background: rgba(27, 94, 59, 0.1);
   color: var(--color-primary);
-  padding: 2px 8px;
+  padding: 3px 8px;
   border-radius: var(--radius-sm);
   margin-bottom: var(--space-xs);
 }

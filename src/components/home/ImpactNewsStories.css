@@ -44,6 +44,9 @@
 }
 
 .initiative-card__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   position: absolute;
   top: 12px;
   left: 12px;
@@ -214,7 +217,9 @@
 }
 
 .story-badge {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   font-size: 0.6875rem;
   font-weight: 700;
   text-transform: uppercase;

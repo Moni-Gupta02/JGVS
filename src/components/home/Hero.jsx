@@ -33,7 +33,7 @@ function Hero() {
       <div className="container hero__content">
         <div className="hero__text">
           <div className="hero__badges-row">
-            <span className="hero__badge">{slide.badge}</span>
+            <span className="hero__badge">{slide.badgeIcon && <span aria-hidden="true">{slide.badgeIcon}</span>} {slide.badge}</span>
             <span className="hero__reg-badge">🏛️ Started 2020 • Registered in 2023 as per Section 8</span>
           </div>
           <h1 className="hero__title">
@@ -61,7 +61,7 @@ function Hero() {
           <div className="video-card">
             <div className="video-card__thumb">
               <img
-                src="https://images.unsplash.com/photo-1488523785076-d742a933b820?w=300&h=200&fit=crop"
+                src="/images/indian-healthcare.jpg"
                 alt="Watch our story"
                 loading="lazy"
                 referrerPolicy="no-referrer"

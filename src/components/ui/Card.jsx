@@ -40,8 +40,6 @@ function Card({
             alt={imageAlt || title || ''}
             className="card__image"
             loading="lazy"
-            referrerPolicy="no-referrer"
-            crossOrigin="anonymous"
             onError={(e) => {
               if (e.currentTarget.parentElement) {
                 e.currentTarget.parentElement.style.display = 'none';

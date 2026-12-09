@@ -1,4 +1,4 @@
-import { FOCUS_AREAS } from '../../constants';
+import { FOCUS_AREAS, SCHOLARSHIP_PROGRAM } from '../../constants';
 import { SectionHeader, Card, Button } from '../ui';
 import './FocusAreas.css';
 
@@ -19,6 +19,23 @@ function FocusAreas() {
             />
           ))}
         </div>
+
+        {/* Scholarship Program Spotlight */}
+        <div className="scholarship-spotlight">
+          <div className="scholarship-spotlight__content">
+            <span className="scholarship-spotlight__tag">
+              <span aria-hidden="true">🎓</span> Scholarship Program
+            </span>
+            <h3 className="scholarship-spotlight__title">{SCHOLARSHIP_PROGRAM.title}</h3>
+            <p className="scholarship-spotlight__desc">{SCHOLARSHIP_PROGRAM.description}</p>
+          </div>
+          <div className="scholarship-spotlight__actions">
+            <Button to="/programs/scholarship" variant="primary" size="md">
+              Apply for Scholarship →
+            </Button>
+          </div>
+        </div>
+
         <div className="focus-areas__cta">
           <Button to="/programs" variant="primary" size="lg">
             View All Programs

@@ -19,7 +19,10 @@ function FlagshipPrograms() {
   return (
     <section className="section flagship-programs">
       <div className="container">
-        <SectionHeader title="Our Flagship Programs" />
+        <SectionHeader
+          title="Our Flagship Programs"
+          subtitle="Grassroots initiatives transforming lives across child welfare, women empowerment, health, safety, and conservation"
+        />
         <div className="flagship-programs__wrapper">
           <button
             type="button"
@@ -38,8 +41,6 @@ function FlagshipPrograms() {
                     src={program.image}
                     alt={program.title}
                     loading="lazy"
-                    referrerPolicy="no-referrer"
-                    crossOrigin="anonymous"
                     onError={(e) => {
                       if (e.currentTarget.parentElement) {
                         e.currentTarget.style.display = 'none';
@@ -51,6 +52,11 @@ function FlagshipPrograms() {
                   </span>
                 </div>
                 <div className="program-card__body">
+                  {program.subtitle && (
+                    <span className="program-card__tag">
+                      <span aria-hidden="true">{program.icon}</span> {program.subtitle}
+                    </span>
+                  )}
                   <h3 className="program-card__title">{program.title}</h3>
                   <p className="program-card__desc">{program.description}</p>
                   <Link to={program.path} className="program-card__link">

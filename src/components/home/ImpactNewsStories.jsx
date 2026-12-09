@@ -38,7 +38,9 @@ function ImpactNewsStories() {
                       }
                     }}
                   />
-                  <span className="initiative-card__tag">{item.tag || 'Focus Area'}</span>
+                  <span className="initiative-card__tag">
+                    {item.tagIcon && <span aria-hidden="true">{item.tagIcon}</span>} {item.tag || 'Focus Area'}
+                  </span>
                 </div>
                 <div className="initiative-card__body">
                   <div className="initiative-card__meta">
@@ -95,7 +97,7 @@ function ImpactNewsStories() {
                     }}
                   />
                   <div className="featured-story__body-h">
-                    <span className="story-badge">Featured Story</span>
+                    <span className="story-badge"><span aria-hidden="true">⭐</span> Featured Story</span>
                     <h4 className="featured-story__title">{featuredStory.title}</h4>
                     <p className="featured-story__excerpt">{featuredStory.excerpt}</p>
                     <Link to={featuredStory.path} className="featured-story__link">

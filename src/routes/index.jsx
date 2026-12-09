@@ -5,13 +5,13 @@ import { LoadingSpinner } from '../components/ui';
 
 import HomePage from '../pages/HomePage';
 import GrantPage from '../pages/GrantPage';
+import ScholarshipPage from '../pages/ScholarshipPage';
+import ProgramDetailPage from '../pages/ProgramDetailPage';
 import { AboutPage, ContactPage } from '../pages/ContentPages';
 import { ProgramsPage, ImpactPage, NotFoundPage } from '../pages/MiscPages';
 import {
   DonatePage,
   TaxReceiptPage,
-  DonationHistoryPage,
-  DonorImpactReportsPage,
   VolunteerRegisterPage,
   VolunteerTrainingPage,
   VolunteerAssignmentsPage,
@@ -67,12 +67,14 @@ const router = createBrowserRouter([
       { path: 'about', element: <AboutPage /> },
       { path: 'contact', element: <ContactPage /> },
       { path: 'grants', element: <GrantPage /> },
+      { path: 'scholarship', element: <ScholarshipPage /> },
       { path: 'donate', element: <DonatePage /> },
       { path: 'internship', element: <InternshipPage /> },
       { path: 'get-involved/internship', element: <InternshipPage /> },
       { path: 'careers/internship', element: <InternshipPage /> },
       { path: 'programs', element: <ProgramsPage /> },
-      { path: 'programs/:slug', element: withSuspense(GenericPage) },
+      { path: 'programs/scholarship', element: <ScholarshipPage /> },
+      { path: 'programs/:slug', element: <ProgramDetailPage /> },
       { path: 'projects', element: withSuspense(GenericPage) },
       { path: 'impact', element: <ImpactPage /> },
       { path: 'partners', element: withSuspense(GenericPage) },
@@ -98,8 +100,6 @@ const router = createBrowserRouter([
       { index: true, element: <DonatePage /> },
       { path: 'donate', element: <DonatePage /> },
       { path: 'tax-receipt', element: <TaxReceiptPage /> },
-      { path: 'history', element: <DonationHistoryPage /> },
-      { path: 'impact-reports', element: <DonorImpactReportsPage /> },
     ],
   },
   /* Volunteer Portal */

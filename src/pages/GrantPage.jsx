@@ -100,7 +100,7 @@ function GrantPage() {
       <div className="grant-page__hero">
         <div className="container grant-page__hero-inner">
           <div>
-            <span className="grant-page__badge">Funding Opportunities</span>
+            <span className="grant-page__badge"><span aria-hidden="true">💰</span> Funding Opportunities</span>
             <h1>Apply for a Grant</h1>
             <p>
               SAARK supports community-led projects in education, agriculture, women empowerment,

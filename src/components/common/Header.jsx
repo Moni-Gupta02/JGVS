@@ -86,7 +86,7 @@ function Header() {
         <div className="container top-bar__inner">
           <div className="top-bar__left">
             <p className="top-bar__tagline">{APP_CONFIG.tagline}</p>
-            <span className="top-bar__reg-pill">Started 2020 • Regd. 2023 as per Section 8</span>
+            <span className="top-bar__reg-pill">🏛️ Started 2020 • Regd. 2023 as per Section 8</span>
           </div>
           <div className="top-bar__right">
             <nav className="top-bar__links" aria-label="Utility navigation">

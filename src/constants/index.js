@@ -41,6 +41,7 @@ export const NAV_LINKS = [
     label: 'OUR PROGRAMS',
     path: '/programs',
     children: [
+      { label: 'Scholarship Program', path: '/programs/scholarship' },
       { label: 'Education & Skill Development', path: '/programs/education' },
       { label: 'Child Care & Protection', path: '/programs/child-care' },
       { label: 'Women Empowerment', path: '/programs/women-empowerment' },
@@ -62,7 +63,6 @@ export const NAV_LINKS = [
       { label: 'Donate', path: '/donor/donate' },
       { label: 'Apply for Grant', path: '/grants' },
       { label: 'Volunteer', path: '/volunteer/register' },
-      { label: 'Partner With Us', path: '/partners/join' },
       { label: 'Fundraise', path: '/get-involved/fundraise' },
       { label: 'Internship', path: '/get-involved/internship' },
     ],
@@ -79,8 +79,6 @@ export const PORTAL_LINKS = [
     items: [
       { label: 'Online Donation', path: '/donor/donate' },
       { label: 'Tax Receipt', path: '/donor/tax-receipt' },
-      { label: 'Donation History', path: '/donor/history' },
-      { label: 'Impact Reports', path: '/donor/impact-reports' },
     ],
   },
   {
@@ -153,136 +151,259 @@ export const FOCUS_AREAS = [
   {
     id: 'education',
     title: 'Education & Skill Development',
-    image:
-      'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=300&fit=crop',
+    image: '/images/indian-digital-students.jpg',
     path: '/programs/education',
     programs: ['Scholarship Program', 'Digital Education', 'Libraries', 'Career Guidance'],
   },
   {
     id: 'child-care',
     title: 'Child Care & Protection',
-    image:
-      'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=300&fit=crop',
+    image: '/images/indian-school-lunch.jpg',
     path: '/programs/child-care',
     programs: ['Child Rights', 'Nutrition', 'Counseling', 'Rehabilitation'],
   },
   {
     id: 'women',
     title: 'Women Empowerment',
-    image:
-      'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=300&fit=crop',
+    image: '/images/indian-women-shg.jpg',
     path: '/programs/women-empowerment',
     programs: ['SHG Formation', 'Entrepreneurship', 'Financial Literacy', 'Leadership Training'],
   },
   {
     id: 'healthcare',
     title: 'Healthcare & Nutrition',
-    image:
-      'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400&h=300&fit=crop',
+    image: '/images/indian-healthcare.jpg',
     path: '/programs/healthcare',
     programs: ['Health Camps', 'Maternal Health', 'Telemedicine', 'Nutrition Support'],
   },
   {
     id: 'agriculture',
     title: 'Sustainable Agriculture',
-    image:
-      'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=400&h=300&fit=crop',
+    image: '/images/indian-farmer.jpg',
     path: '/programs/agriculture',
     programs: ['Organic Farming', 'Natural Farming', 'Hydroponics', 'FPO Promotion', 'Agri Business'],
   },
   {
     id: 'herbs',
     title: 'Herbs, Spices & Medicinal Plants',
-    image:
-      'https://images.unsplash.com/photo-1466692476867-aef1dfb1e735?w=400&h=300&fit=crop',
+    image: '/images/indian-herbs-women.jpg',
     path: '/programs/herbs',
     programs: ['Tulsi', 'Ashwagandha', 'Aloe Vera', 'Ginger', 'Turmeric', 'Herbal Processing'],
   },
   {
     id: 'fisheries',
     title: 'Fisheries & Aquatic Biodiversity',
-    image:
-      'https://images.unsplash.com/photo-1544551763-77aef415d3c3?w=400&h=300&fit=crop',
+    image: '/images/indian-fisheries.jpg',
     path: '/programs/fisheries',
     programs: ['Biofloc', 'Cage Culture', 'Fish Hatchery', 'Fish Feed'],
   },
   {
     id: 'environment',
     title: 'Environment & Climate Action',
-    image:
-      'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&h=300&fit=crop',
+    image: '/images/indian-environment.jpg',
     path: '/programs/environment',
     programs: ['Plantation', 'Water Conservation', 'Waste Management', 'Renewable Energy', 'Climate Awareness'],
   },
 ];
 
+/* Flagship Programs matching SAARK Philanthropy Foundation Programme Points: 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12 */
 export const FLAGSHIP_PROGRAMS = [
   {
-    id: 'herbal-village',
-    title: 'Herbal Village Mission',
+    id: 'childcare-plus',
+    number: 1,
+    title: 'SAARK ChildCARE+',
+    subtitle: 'Every Child Safe, Healthy and Empowered',
     description:
-      'Promoting cultivation of medicinal plants and herbs to create sustainable livelihoods in rural communities.',
-    image:
-      'https://images.unsplash.com/photo-1466692476867-aef1dfb1e735?w=500&h=350&fit=crop',
-    icon: '🌿',
-    path: '/programs/herbal-village',
-  },
-  {
-    id: 'agriculture-mission',
-    title: 'Sustainable Agriculture Mission',
-    description:
-      'Empowering farmers with organic farming techniques, natural inputs, and market linkages for better yields.',
-    image:
-      'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=500&h=350&fit=crop',
-    icon: '🌾',
-    path: '/programs/agriculture-mission',
-  },
-  {
-    id: 'child-protection',
-    title: 'SAARK Child Protection Initiative',
-    description:
-      'Ensuring every child has access to education, nutrition, and a safe environment to grow and thrive.',
-    image:
-      'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500&h=350&fit=crop',
+      'Every Child Safe, Healthy and Empowered. Ensuring child protection, nutrition, early education, and safe childhood environments across rural communities.',
+    image: '/images/indian-kids-school.jpg',
     icon: '👶',
-    path: '/programs/child-protection',
+    path: '/programs/childcare-plus',
+    highlights: ['Child Safety & Rights', 'Nutritional Support', 'Early Childhood Education', 'Counseling & Welfare'],
   },
   {
-    id: 'women-collective',
-    title: 'SAARK Women Collective Program',
+    id: 'udaan',
+    number: 2,
+    title: 'SAARK UDAAN',
+    subtitle: 'Adolescent Girls Empowerment Programme',
     description:
-      'Building self-help groups and entrepreneurship opportunities for women in underserved communities.',
-    image:
-      'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&h=350&fit=crop',
-    icon: '👩',
-    path: '/programs/women-collective',
+      'Adolescent Girls Empowerment Programme focusing on Health, Education, Safety, Life Skills, and Leadership for girls across underserved communities.',
+    image: '/images/indian-schoolgirls-rural.jpg',
+    icon: '🦋',
+    path: '/programs/udaan',
+    highlights: ['Health & Hygiene', 'Education Continuity', 'Safety Awareness', 'Skills & Leadership'],
   },
   {
-    id: 'fisheries-mission',
-    title: 'Fisheries Development Mission',
+    id: 'women-shg',
+    number: 3,
+    title: 'Women SHG',
+    subtitle: 'Livelihood Credit Support Programme',
     description:
-      'Supporting fisherfolk with modern techniques, hatcheries, and sustainable aquaculture practices.',
-    image:
-      'https://images.unsplash.com/photo-1544551763-77aef415d3c3?w=500&h=350&fit=crop',
-    icon: '🐟',
-    path: '/programs/fisheries-mission',
+      'Livelihood Credit Support Programme advancing Financial Inclusion & Self-Reliance through community Self-Help Groups and micro-enterprises.',
+    image: '/images/indian-women-shg.jpg',
+    icon: '👩‍👩‍👧‍👧',
+    path: '/programs/women-shg',
+    highlights: ['Financial Inclusion', 'Micro-Credit Linkages', 'Enterprise Training', 'Self-Reliance'],
   },
   {
-    id: 'aquatic-biodiversity',
-    title: 'Aquatic Biodiversity Mission',
+    id: 'nyay-path',
+    number: 4,
+    title: 'SAARK Nyay PATH',
+    subtitle: 'Legal Support & Referral',
     description:
-      'Conserving rivers, wetlands, and native aquatic species through community-led protection initiatives.',
-    image:
-      'https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=500&h=350&fit=crop',
-    icon: '🌊',
-    path: '/programs/aquatic-biodiversity',
+      'Legal Support & Referral initiative providing grassroots legal awareness, rights counseling, documentation help, and justice referrals.',
+    image: '/images/indian-nyay-legal.jpg',
+    icon: '⚖️',
+    path: '/programs/nyay-path',
+    highlights: ['Free Legal Awareness', 'Rights Advocacy', 'Documentation Assistance', 'Legal Aid Referrals'],
+  },
+  {
+    id: 'agri-samriddhi',
+    number: 5,
+    title: 'SAARK AGRI-SAMRIDDHI',
+    subtitle: 'Strengthening Women Groups for Sustainable Agriculture',
+    description:
+      'Strengthening Women Groups for Sustainable Agriculture through organic cultivation training, seed collectives, and farm-to-market linkages.',
+    image: '/images/indian-farmer.jpg',
+    icon: '🌱',
+    path: '/programs/agri-samriddhi',
+    highlights: ['Women Farmer Collectives', 'Organic Cultivation', 'Climate-Resilient Farming', 'Market Linkages'],
+  },
+  {
+    id: 'biodiversity-plus',
+    number: 7,
+    title: 'SAARK BIODIVERSITY+',
+    subtitle: 'Conservation for Greener Planet',
+    description:
+      'Conservation for Greener Planet through community-led native tree plantation, ecosystem restoration, and environmental stewardship.',
+    image: '/images/indian-environment.jpg',
+    icon: '🌳',
+    path: '/programs/biodiversity-plus',
+    highlights: ['Native Plantation Drives', 'Ecosystem Restoration', 'Water & Soil Care', 'Community Green Stewardship'],
+  },
+  {
+    id: 'surakshit-path',
+    number: 8,
+    title: 'SURAKSHIT PATH',
+    subtitle: 'Road Safety & Cyber Safety',
+    description:
+      'Road Safety & Cyber Safety awareness workshops equipping youth, school students, and citizens with safe mobility and digital security practices.',
+    image: '/images/indian-digital-students.jpg',
+    icon: '🚧',
+    path: '/programs/surakshit-path',
+    highlights: ['Road Safety Workshops', 'Cyber Hygiene & Safety', 'School Awareness Camps', 'Digital Literacy'],
+  },
+  {
+    id: 'anandam',
+    number: 9,
+    title: 'SAARK ANANDAM',
+    subtitle: 'Old Age Home',
+    description:
+      'Old Age Home offering dignified residential care, medical attention, nutritious meals, and compassionate community living for senior citizens.',
+    image: '/images/indian-elders.jpg',
+    icon: '🏡',
+    path: '/programs/anandam',
+    highlights: ['Dignified Senior Care', 'Regular Health Checkups', 'Nutritious Meals', 'Community Companionship'],
+  },
+  {
+    id: 'nanhe-kadam',
+    number: 10,
+    title: 'SAARK NANHE KADAM',
+    subtitle: 'Child Shelter Home',
+    description:
+      'Child Shelter Home providing safe residential care, schooling, emotional support, and holistic rehabilitation for vulnerable and orphaned children.',
+    image: '/images/indian-school-lunch.jpg',
+    icon: '🏠',
+    path: '/programs/nanhe-kadam',
+    highlights: ['Safe Shelter & Care', 'School Enrollment', 'Nutrition & Health', 'Holistic Rehabilitation'],
+  },
+  {
+    id: 'herb-plus',
+    number: 11,
+    title: 'Herb Plus',
+    subtitle: 'Health & Wellness',
+    description:
+      'Health & Wellness initiative promoting medicinal herb cultivation, traditional preventive healthcare, and community nutrition awareness.',
+    image: '/images/indian-herbs-women.jpg',
+    icon: '🌿',
+    path: '/programs/herb-plus',
+    highlights: ['Medicinal Plant Gardens', 'Herbal Wellness', 'Preventive Health Camps', 'Rural Livelihoods'],
+  },
+  {
+    id: 'eco-fauna',
+    number: 12,
+    title: 'Eco-Fauna',
+    subtitle: 'Wildlife & Nature Care',
+    description:
+      'Wildlife & Nature Care dedicated to protecting native fauna, conserving habitats, and promoting peaceful human-wildlife coexistence.',
+    image: '/images/indian-wildlife.jpg',
+    icon: '🦌',
+    path: '/programs/eco-fauna',
+    highlights: ['Wildlife Protection', 'Habitat Conservation', 'Community Awareness', 'Nature Care'],
   },
 ];
 
+export const SCHOLARSHIP_PROGRAM = {
+  title: 'SAARK Scholarship Program',
+  tagline: 'Empowering Meritorious & Underserved Students Across India',
+  description:
+    'Financial assistance, learning kits, digital access, and mentorship for deserving students—helping children and adolescent girls stay in school and pursue higher education without financial barriers.',
+  stats: [
+    { value: '1,200+', label: 'Scholars Supported' },
+    { value: '65%', label: 'Girl Child Recipients' },
+    { value: '100%', label: 'Direct Fee & Kit Aid' },
+  ],
+  tracks: [
+    {
+      id: 'school-merit',
+      icon: '📚',
+      title: 'School Education Scholarship',
+      badge: 'Classes 1 – 12',
+      description:
+        'Covers school tuition fees, textbooks, uniforms, and exam fees for children from economically weaker and rural families.',
+    },
+    {
+      id: 'udaan-girls',
+      icon: '🦋',
+      title: 'SAARK UDAAN Girls Scholarship',
+      badge: 'Adolescent Girls',
+      description:
+        'Dedicated support under SAARK UDAAN to prevent dropouts among adolescent girls and build academic & leadership confidence.',
+    },
+    {
+      id: 'higher-vocational',
+      icon: '🎓',
+      title: 'Higher Education & Skill Grant',
+      badge: 'College & ITI',
+      description:
+        'Tuition stipends and vocational training aid for college students, nursing/paramedical learners, and rural youth.',
+    },
+    {
+      id: 'digital-stem',
+      icon: '💻',
+      title: 'Digital & STEM Learning Support',
+      badge: 'Tech Access',
+      description:
+        'Provides study tablets, internet stipends, and coding/STEM mentorship for bright students in underserved districts.',
+    },
+  ],
+  eligibility: [
+    'Indian citizen currently enrolled in a recognized school, ITI, diploma, or undergraduate college.',
+    'Annual family income below ₹3,00,000 (priority for rural households, single-parent families, and women-headed households).',
+    'Consistent academic attendance (minimum 75%) or verified community need recommendation.',
+    'Special priority for adolescent girls under SAARK UDAAN and children under SAARK ChildCARE+.',
+  ],
+  steps: [
+    { title: 'Submit Application', description: 'Fill out the online SAARK Scholarship form with student & family details.' },
+    { title: 'Document Verification', description: 'Our team verifies school enrollment, income certificate, and academic records.' },
+    { title: 'Mentorship Interaction', description: 'Shortlisted students complete a brief interaction with the SPF Scholarship Panel.' },
+    { title: 'Scholarship Disbursal', description: 'Direct fee payment to institution or study kit/stipend transfer to the scholar.' },
+  ],
+};
+
 export const HERO_SLIDES = [
   {
-    image:
-      'https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=1600&h=900&fit=crop',
+    image: '/images/indian-kids-school.jpg',
+    badgeIcon: '🤝',
     badge: 'TOGETHER FOR A BETTER TOMORROW',
     title: 'Building Sustainable Communities for',
     highlight: 'Future Generations',
@@ -290,8 +411,8 @@ export const HERO_SLIDES = [
       'SAARK Philanthropy Foundation works across education, healthcare, agriculture, women empowerment, and environmental conservation to create lasting change in rural India.',
   },
   {
-    image:
-      'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1600&h=900&fit=crop',
+    image: '/images/indian-farmer.jpg',
+    badgeIcon: '🌾',
     badge: 'EMPOWERING RURAL FARMERS',
     title: 'Transforming Agriculture for',
     highlight: 'Sustainable Livelihoods',
@@ -299,8 +420,8 @@ export const HERO_SLIDES = [
       'Through organic farming, natural inputs, and market linkages, we help farmers increase yields while protecting the environment.',
   },
   {
-    image:
-      'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1600&h=900&fit=crop',
+    image: '/images/indian-women-shg.jpg',
+    badgeIcon: '👩',
     badge: 'WOMEN LEADING CHANGE',
     title: 'Empowering Women Through',
     highlight: 'Collective Action',
@@ -320,36 +441,36 @@ export const IMPACT_MAP_STATS = [
 export const NEWS_ITEMS = [
   {
     id: 1,
+    tagIcon: '🛡️',
     tag: 'Child Protection',
     date: 'Active Program',
     title: 'Working on Child Protection: Safe Spaces, Rights & Rehabilitation',
     description:
       'Providing child welfare, education access, prevention of child labor, psychological support, and safe shelter for children in vulnerable rural communities.',
-    image:
-      'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500&h=350&fit=crop',
-    path: '/programs/child-care',
+    image: '/images/indian-school-lunch.jpg',
+    path: '/programs/childcare-plus',
   },
   {
     id: 2,
+    tagIcon: '🦋',
     tag: 'Girls Improvement',
     date: 'Active Program',
     title: 'Girls Improvement & Empowerment: Education & Life-Skills Mentorship',
     description:
       'Dedicated support for adolescent girls, including education scholarships, digital literacy, health & hygiene awareness, and leadership mentorship programs.',
-    image:
-      'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&h=350&fit=crop',
-    path: '/programs/women-empowerment',
+    image: '/images/indian-schoolgirls-rural.jpg',
+    path: '/programs/udaan',
   },
   {
     id: 3,
+    tagIcon: '🤝',
     tag: 'Safeguarding',
     date: 'Active Program',
     title: 'Community Vigilance for Child Protection & Girl Child Well-being',
     description:
       'Grassroots village committees ensuring zero school dropout for girls, child rights safeguarding, and legal assistance for vulnerable families.',
-    image:
-      'https://images.unsplash.com/photo-1488523785076-d742a933b820?w=500&h=350&fit=crop',
-    path: '/programs/child-care',
+    image: '/images/indian-nyay-legal.jpg',
+    path: '/programs/nyay-path',
   },
 ];
 
@@ -359,30 +480,26 @@ export const SUCCESS_STORIES = [
     title: 'From Farmer to Entrepreneur',
     excerpt:
       'Meet Priya, who transformed her small farm into a thriving herbal products business, employing 15 women from her village.',
-    image:
-      'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=300&fit=crop',
+    image: '/images/indian-herbs-women.jpg',
     path: '/stories/priya-entrepreneur',
     featured: true,
   },
   {
     id: 2,
-    title: 'A Child\'s Dream Realized',
-    image:
-      'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=80&h=80&fit=crop',
+    title: "A Child's Dream Realized",
+    image: '/images/indian-kids-school.jpg',
     path: '/stories/child-dream',
   },
   {
     id: 3,
     title: 'Village Water Revolution',
-    image:
-      'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=80&h=80&fit=crop',
+    image: '/images/indian-environment.jpg',
     path: '/stories/water-revolution',
   },
   {
     id: 4,
     title: 'Fisherfolk Success Story',
-    image:
-      'https://images.unsplash.com/photo-1544551763-77aef415d3c3?w=80&h=80&fit=crop',
+    image: '/images/indian-fisheries.jpg',
     path: '/stories/fisherfolk',
   },
 ];
@@ -404,11 +521,11 @@ export const ABOUT_SECTIONS = {
   mission:
     'To empower rural and underserved communities through integrated programs in education, child protection, healthcare, sustainable agriculture, women empowerment, and environmental conservation.',
   values: [
-    { title: 'Integrity', description: 'Transparency and accountability in all our actions' },
-    { title: 'Compassion', description: 'Serving with empathy and respect for all' },
-    { title: 'Sustainability', description: 'Creating lasting impact for future generations' },
-    { title: 'Innovation', description: 'Embracing new approaches to solve old challenges' },
-    { title: 'Collaboration', description: 'Working together with communities and partners' },
+    { icon: 'integrity', title: 'Integrity', description: 'Transparency and accountability in all our actions' },
+    { icon: 'compassion', title: 'Compassion', description: 'Serving with empathy and respect for all' },
+    { icon: 'sustainability', title: 'Sustainability', description: 'Creating lasting impact for future generations' },
+    { icon: 'innovation', title: 'Innovation', description: 'Embracing new approaches to solve old challenges' },
+    { icon: 'collaboration', title: 'Collaboration', description: 'Working together with communities and partners' },
   ],
   journey: [
     { year: '2020', event: 'Started operations with grassroots child protection, girls welfare, and rural support' },
@@ -429,6 +546,7 @@ export const FOOTER_QUICK_LINKS = [
 ];
 
 export const FOOTER_PROGRAM_LINKS = [
+  { label: 'Scholarship Program', path: '/programs/scholarship' },
   { label: 'Education', path: '/programs/education' },
   { label: 'Child Protection', path: '/programs/child-care' },
   { label: 'Women Empowerment', path: '/programs/women-empowerment' },
@@ -441,7 +559,6 @@ export const FOOTER_INVOLVE_LINKS = [
   { label: 'Apply for Grant', path: '/grants' },
   { label: 'Volunteer', path: '/volunteer/register' },
   { label: 'Internship', path: '/get-involved/internship' },
-  { label: 'Partner', path: '/partners/join' },
   { label: 'Fundraise', path: '/get-involved/fundraise' },
   { label: 'Donate', path: '/donor/donate' },
 ];
