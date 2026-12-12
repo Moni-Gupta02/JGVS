@@ -73,13 +73,6 @@
   opacity: 0.4;
 }
 
-.top-bar__lang {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-  cursor: pointer;
-}
-
 .top-bar__social {
   display: flex;
   gap: 0.625rem;

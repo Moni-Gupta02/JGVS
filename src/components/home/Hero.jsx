@@ -52,7 +52,7 @@ function Hero() {
               Explore Programs
             </Button>
             <Button to="/volunteer/register" variant="outline-light" size="md">
-              Volunteer
+              Become Volunteer
             </Button>
           </div>
         </div>

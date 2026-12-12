@@ -29,9 +29,6 @@ export const SOCIAL_LINKS = [
 
 export const TOP_BAR_LINKS = [
   { label: 'Started 2020 • Regd. 2023 (Section 8)', path: '/about' },
-  { label: 'News & Events', path: '/media/news' },
-  { label: 'Careers', path: '/careers' },
-  { label: 'Resources', path: '/resources' },
 ];
 
 export const NAV_LINKS = [
@@ -54,17 +51,22 @@ export const NAV_LINKS = [
       { label: 'Environment & Climate', path: '/programs/environment' },
     ],
   },
-  { label: 'PROJECTS', path: '/projects' },
+  {
+    label: 'PROJECTS',
+    path: '/projects',
+    children: [
+      { label: 'SAARK UDAAN', path: '/programs/udaan' },
+      { label: 'SAARK ChildCARE+', path: '/programs/childcare-plus' },
+      { label: 'Agriculture', path: '/programs/agriculture' },
+    ],
+  },
   { label: 'IMPACT', path: '/impact' },
   {
     label: 'GET INVOLVED',
     path: '/get-involved',
     children: [
-      { label: 'Donate', path: '/donor/donate' },
       { label: 'Apply for Grant', path: '/grants' },
-      { label: 'Volunteer', path: '/volunteer/register' },
-      { label: 'Fundraise', path: '/get-involved/fundraise' },
-      { label: 'Internship', path: '/get-involved/internship' },
+      { label: 'Become Volunteer', path: '/volunteer/register' },
     ],
   },
   { label: 'PARTNERS', path: '/partners' },
@@ -557,10 +559,7 @@ export const FOOTER_PROGRAM_LINKS = [
 
 export const FOOTER_INVOLVE_LINKS = [
   { label: 'Apply for Grant', path: '/grants' },
-  { label: 'Volunteer', path: '/volunteer/register' },
-  { label: 'Internship', path: '/get-involved/internship' },
-  { label: 'Fundraise', path: '/get-involved/fundraise' },
-  { label: 'Donate', path: '/donor/donate' },
+  { label: 'Become Volunteer', path: '/volunteer/register' },
 ];
 
 export const GRANT_ORG_TYPES = [

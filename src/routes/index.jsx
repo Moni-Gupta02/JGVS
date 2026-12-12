@@ -8,7 +8,7 @@ import GrantPage from '../pages/GrantPage';
 import ScholarshipPage from '../pages/ScholarshipPage';
 import ProgramDetailPage from '../pages/ProgramDetailPage';
 import { AboutPage, ContactPage } from '../pages/ContentPages';
-import { ProgramsPage, ImpactPage, NotFoundPage } from '../pages/MiscPages';
+import { ProgramsPage, ProjectsPage, ImpactPage, NotFoundPage } from '../pages/MiscPages';
 import {
   DonatePage,
   TaxReceiptPage,
@@ -75,7 +75,7 @@ const router = createBrowserRouter([
       { path: 'programs', element: <ProgramsPage /> },
       { path: 'programs/scholarship', element: <ScholarshipPage /> },
       { path: 'programs/:slug', element: <ProgramDetailPage /> },
-      { path: 'projects', element: withSuspense(GenericPage) },
+      { path: 'projects', element: <ProjectsPage /> },
       { path: 'impact', element: <ImpactPage /> },
       { path: 'partners', element: withSuspense(GenericPage) },
       { path: 'partners/join', element: withSuspense(GenericPage) },

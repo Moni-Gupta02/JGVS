@@ -100,6 +100,55 @@ function ProgramsPage() {
   );
 }
 
+function ProjectsPage() {
+  const udaan = FLAGSHIP_PROGRAMS.find((p) => p.id === 'udaan');
+  const childcarePlus = FLAGSHIP_PROGRAMS.find((p) => p.id === 'childcare-plus');
+  const agriculture = FOCUS_AREAS.find((f) => f.id === 'agriculture');
+
+  const projects = [
+    udaan,
+    childcarePlus,
+    agriculture && {
+      ...agriculture,
+      title: 'Agriculture',
+      subtitle: agriculture.title,
+      description: `Grassroots initiatives in ${agriculture.programs.join(', ')} empowering rural farmers and sustainable livelihoods.`,
+      icon: '🌱',
+    },
+  ].filter(Boolean);
+
+  return (
+    <GenericContentPage
+      title="Our Projects"
+      subtitle="Focused grassroots projects driving sustainable change across communities"
+    >
+      <div className="feature-grid" style={{ padding: '2.5rem 0' }}>
+        {projects.map((project) => (
+          <div key={project.id} className="feature-card">
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
+              {project.icon && (
+                <span style={{ fontSize: '1.5rem' }} aria-hidden="true">
+                  {project.icon}
+                </span>
+              )}
+              <h3 style={{ margin: 0 }}>{project.title}</h3>
+            </div>
+            {project.subtitle && (
+              <p style={{ fontWeight: 600, color: 'var(--color-accent)', fontSize: '0.8125rem', marginBottom: '0.4rem' }}>
+                {project.subtitle}
+              </p>
+            )}
+            <p style={{ marginBottom: '0.75rem' }}>{project.description}</p>
+            <Link to={project.path} style={{ fontSize: '0.8125rem', fontWeight: 700, color: 'var(--color-primary)' }}>
+              Learn More →
+            </Link>
+          </div>
+        ))}
+      </div>
+    </GenericContentPage>
+  );
+}
+
 function ImpactPage() {
   return (
     <GenericContentPage title="Our Impact" subtitle="Measuring change across communities in India">
@@ -139,4 +188,4 @@ function NotFoundPage() {
   );
 }
 
-export { ProgramsPage, ImpactPage, NotFoundPage };
+export { ProgramsPage, ProjectsPage, ImpactPage, NotFoundPage };

@@ -97,9 +97,6 @@ function Header() {
                 </span>
               ))}
             </nav>
-            <div className="top-bar__lang">
-              <span aria-hidden="true">🌐</span> English
-            </div>
             <div className="top-bar__social">
               {SOCIAL_LINKS.map((social) => (
                 <a
