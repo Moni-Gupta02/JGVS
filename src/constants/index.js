@@ -11,10 +11,10 @@ export const APP_CONFIG = {
   legalStatus: 'Registered under Section 8 (Non-Profit Company)',
   contact: {
     email: import.meta.env.VITE_CONTACT_EMAIL || 'info@saarkfoundation.org',
-    phone: import.meta.env.VITE_CONTACT_PHONE || '+91-9876543210',
+    phone: import.meta.env.VITE_CONTACT_PHONE || '8090517004',
     address:
       import.meta.env.VITE_CONTACT_ADDRESS ||
-      'SAARK Foundation, New Delhi, India',
+      'H No-127, vill-chakfarid , post- bahariyabad, Ghazipur -275204 up',
   },
   apiBaseUrl: import.meta.env.VITE_API_BASE_URL || 'http://localhost:3000/api',
 };
@@ -60,7 +60,9 @@ export const NAV_LINKS = [
       { label: 'Agriculture', path: '/programs/agriculture' },
     ],
   },
+  { label: 'ISAN NETWORK', path: '/isan' },
   { label: 'IMPACT', path: '/impact' },
+  { label: 'OUR LEADERSHIP', path: '/leadership' },
   {
     label: 'GET INVOLVED',
     path: '/get-involved',
@@ -70,7 +72,6 @@ export const NAV_LINKS = [
     ],
   },
   { label: 'PARTNERS', path: '/partners' },
-  { label: 'MEDIA', path: '/media' },
   { label: 'CONTACT US', path: '/contact' },
 ];
 
@@ -542,9 +543,10 @@ export const FOOTER_QUICK_LINKS = [
   { label: 'About Us', path: '/about' },
   { label: 'Our Programs', path: '/programs' },
   { label: 'Projects', path: '/projects' },
+  { label: 'ISAN Network', path: '/isan' },
   { label: 'Impact', path: '/impact' },
+  { label: 'Our Leadership', path: '/leadership' },
   { label: 'Careers', path: '/careers' },
-  { label: 'Media', path: '/media' },
 ];
 
 export const FOOTER_PROGRAM_LINKS = [
@@ -593,3 +595,5 @@ export const GRANT_STEPS = [
 ];
 
 export * from './donation';
+export * from './isan';
+export * from './leadership';

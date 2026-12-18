@@ -7,6 +7,8 @@ import HomePage from '../pages/HomePage';
 import GrantPage from '../pages/GrantPage';
 import ScholarshipPage from '../pages/ScholarshipPage';
 import ProgramDetailPage from '../pages/ProgramDetailPage';
+import IsanPage from '../pages/IsanPage';
+import LeadershipPage from '../pages/LeadershipPage';
 import { AboutPage, ContactPage } from '../pages/ContentPages';
 import { ProgramsPage, ProjectsPage, ImpactPage, NotFoundPage } from '../pages/MiscPages';
 import {
@@ -76,7 +78,11 @@ const router = createBrowserRouter([
       { path: 'programs/scholarship', element: <ScholarshipPage /> },
       { path: 'programs/:slug', element: <ProgramDetailPage /> },
       { path: 'projects', element: <ProjectsPage /> },
+      { path: 'isan', element: <IsanPage /> },
+      { path: 'isan-network', element: <IsanPage /> },
       { path: 'impact', element: <ImpactPage /> },
+      { path: 'leadership', element: <LeadershipPage /> },
+      { path: 'our-leadership', element: <LeadershipPage /> },
       { path: 'partners', element: withSuspense(GenericPage) },
       { path: 'partners/join', element: withSuspense(GenericPage) },
       { path: 'media', element: withSuspense(GenericPage) },

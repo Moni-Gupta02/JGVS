@@ -142,7 +142,7 @@ function ContactForm() {
             <div className="contact-map">
               <iframe
                 title="SAARK Foundation Location"
-                src="https://maps.google.com/maps?q=New+Delhi,India&output=embed"
+                src="https://maps.google.com/maps?q=Bahariyabad,Ghazipur,Uttar+Pradesh+275204&output=embed"
                 width="100%"
                 height="180"
                 style={{ border: 0, borderRadius: '10px' }}
