@@ -297,6 +297,7 @@ function IsanPage() {
       <section className="isan-hero">
         <div className="container isan-hero__inner">
           <div className="isan-hero__content">
+            <span className="isan-hero__eyebrow">{ISAN_HERO.eyebrow}</span>
             <h1 className="isan-hero__title">
               <span className="isan-hero__title-primary">{ISAN_HERO.titlePrimary}</span>{' '}
               <span className="isan-hero__title-accent">{ISAN_HERO.titleAccent}</span>
@@ -324,13 +325,6 @@ function IsanPage() {
               >
                 Explore ISAN Network <span aria-hidden="true">→</span>
               </button>
-              <button
-                type="button"
-                className="isan-btn isan-btn--outline"
-                onClick={handleOpenMembershipForm}
-              >
-                Apply for Membership <span aria-hidden="true">→</span>
-              </button>
             </div>
           </div>
 
@@ -341,6 +335,7 @@ function IsanPage() {
                 alt="ISAN Network community engagement across India"
                 className="isan-hero__photo"
               />
+              <div className="isan-hero__photo-fade" aria-hidden="true" />
               <div className="isan-hero__ribbon">
                 <span>{ISAN_HERO.ribbonText}</span>
               </div>
@@ -360,6 +355,14 @@ function IsanPage() {
                 <h2 className="isan-card__title">{ISAN_OVERVIEW.title}</h2>
               </div>
               <p className="isan-overview__text">{ISAN_OVERVIEW.summary}</p>
+
+              <div className="isan-overview__pillars" aria-label="ISAN Network core actions">
+                {ISAN_OVERVIEW.corePillars.map((pillar) => (
+                  <span key={pillar} className="isan-overview__pillar-pill">
+                    {pillar}
+                  </span>
+                ))}
+              </div>
 
               {showMoreOverview && (
                 <ul className="isan-overview__points">
@@ -463,7 +466,9 @@ function IsanPage() {
                       </div>
                       <h3 className="isan-member-card__name">{member.name}</h3>
                       <p className="isan-member-card__state">{member.state}</p>
-                      <span className="isan-member-card__focus">{member.focus}</span>
+                      {showAllMembers && (
+                        <span className="isan-member-card__focus">{member.focus}</span>
+                      )}
                     </div>
                   ))}
                 </div>
@@ -524,7 +529,7 @@ function IsanPage() {
                     aria-label="Map of India showing ISAN Network presence across states and districts"
                   >
                     <path
-                      d="M112 18 L128 24 L136 38 L152 46 L146 62 L162 72 L156 88 L174 96 L196 104 L216 102 L232 92 L248 102 L244 118 L258 128 L246 142 L232 138 L220 148 L210 132 L198 136 L204 152 L192 164 L182 184 L164 202 L148 218 L138 242 L128 268 L116 292 L106 286 L96 258 L84 234 L76 206 L64 186 L56 164 L40 152 L32 134 L46 122 L62 124 L68 104 L82 92 L88 74 L82 54 L94 36 Z"
+                      d="M114 14 L128 19 L137 26 L133 38 L142 46 L136 58 L144 68 L148 80 L166 91 L188 100 L206 102 L222 93 L236 86 L248 92 L258 99 L262 110 L252 122 L242 128 L238 144 L228 146 L221 132 L212 134 L214 146 L204 146 L198 134 L189 144 L196 158 L184 172 L166 190 L146 210 L137 234 L129 258 L121 284 L112 292 L105 284 L96 254 L86 226 L80 198 L73 176 L72 158 L54 156 L42 145 L46 132 L36 125 L48 113 L65 112 L74 96 L84 82 L88 64 L82 48 L92 32 L102 22 Z"
                       className="isan-india-map__land"
                     />
                     {ISAN_PRESENCE.mapPins.map((pin) => {

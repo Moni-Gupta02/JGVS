@@ -1,10 +1,11 @@
 export const ISAN_HERO = {
+  eyebrow: 'An Initiative of SAARK • Global Network for Sustainable Development',
   titlePrimary: 'ISAN',
   titleAccent: 'NETWORK',
   tagline: 'Together for a Better Society.',
   description:
     'Connecting People, Organisations and Communities for Sustainable Social Development.',
-  image: '/images/indian-schoolgirls-rural.jpg',
+  image: '/images/indian-healthcare.jpg',
   ribbonText: 'Stronger Together...',
   stats: [
     { id: 'members', icon: 'users', value: '500+', label: 'Network Members' },
@@ -18,6 +19,7 @@ export const ISAN_OVERVIEW = {
   title: 'Network Overview',
   summary:
     'ISAN Network is a collaborative platform of committed organisations, working together for inclusive and sustainable development across India.',
+  corePillars: ['Collaborate', 'Connect', 'Empower', 'Create Impact'],
   expandedPoints: [
     'Cross-learning and capacity building among grassroots NGOs, SHGs, and community leaders.',
     'Joint programme implementation across child protection, women empowerment, health, and livelihoods.',
@@ -183,15 +185,15 @@ export const ISAN_PRESENCE = {
     { id: 'lives', icon: 'community', value: 'Millions', label: 'Lives Touched' },
   ],
   mapPins: [
-    { id: 'north', x: 112, y: 74, label: 'Uttarakhand & North' },
-    { id: 'up', x: 138, y: 112, label: 'Uttar Pradesh' },
-    { id: 'raj', x: 76, y: 118, label: 'Rajasthan' },
-    { id: 'bihar', x: 184, y: 120, label: 'Bihar' },
-    { id: 'jharkhand', x: 180, y: 146, label: 'Jharkhand' },
-    { id: 'mp', x: 118, y: 152, label: 'Madhya Pradesh' },
-    { id: 'maharashtra', x: 96, y: 192, label: 'Maharashtra' },
-    { id: 'odisha', x: 174, y: 178, label: 'Odisha' },
-    { id: 'south', x: 118, y: 248, label: 'South India' },
+    { id: 'north', x: 112, y: 66, label: 'Uttarakhand & North' },
+    { id: 'raj', x: 74, y: 118, label: 'Rajasthan' },
+    { id: 'up', x: 138, y: 110, label: 'Uttar Pradesh (Ghazipur & Districts)' },
+    { id: 'bihar', x: 182, y: 120, label: 'Bihar' },
+    { id: 'jharkhand', x: 178, y: 146, label: 'Jharkhand' },
+    { id: 'mp', x: 116, y: 148, label: 'Madhya Pradesh' },
+    { id: 'maharashtra', x: 92, y: 192, label: 'Maharashtra' },
+    { id: 'odisha', x: 170, y: 178, label: 'Odisha' },
+    { id: 'south', x: 116, y: 248, label: 'South India' },
   ],
 };
 

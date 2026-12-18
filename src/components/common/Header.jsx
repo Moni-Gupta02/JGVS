@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import {
   APP_CONFIG,
   TOP_BAR_LINKS,
@@ -79,8 +79,6 @@ function NavDropdown({ item, onClose }) {
 function Header() {
   const scrolled = useScrollPosition(50);
   const { isOpen, toggle, close } = useMobileMenu();
-  const { pathname } = useLocation();
-  const isHomePage = pathname === '/';
 
   return (
     <header className={`header ${scrolled ? 'header--scrolled' : ''}`}>
@@ -126,23 +124,19 @@ function Header() {
                 className="logo__img"
               />
             </Link>
-            {isHomePage && (
-              <>
-                <span className="header-brand__divider" aria-hidden="true" />
-                <Link
-                  to="/isan"
-                  className="logo-partner"
-                  onClick={close}
-                  aria-label="ISAN Network - An Initiative of SAARK"
-                >
-                  <img
-                    src="/isan-logo.png"
-                    alt="ISAN Network - Global Network for Sustainable Development"
-                    className="logo__isan-img"
-                  />
-                </Link>
-              </>
-            )}
+            <span className="header-brand__divider" aria-hidden="true" />
+            <Link
+              to="/isan"
+              className="logo-partner"
+              onClick={close}
+              aria-label="ISAN Network - An Initiative of SAARK"
+            >
+              <img
+                src="/isan-logo.png"
+                alt="ISAN Network - Global Network for Sustainable Development"
+                className="logo__isan-img"
+              />
+            </Link>
           </div>
 
           <nav className={`nav ${isOpen ? 'nav--open' : ''}`} aria-label="Main navigation">

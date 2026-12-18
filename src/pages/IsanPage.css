@@ -3,6 +3,10 @@
   color: var(--color-text);
 }
 
+.isan-page .container {
+  max-width: 1320px;
+}
+
 /* Buttons */
 .isan-btn {
   display: inline-flex;
@@ -80,6 +84,20 @@
   padding-bottom: var(--space-xl);
 }
 
+.isan-hero__eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  background: rgba(57, 168, 50, 0.12);
+  border: 1px solid rgba(27, 94, 59, 0.18);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 0.65rem;
+}
+
 .isan-hero__title {
   font-family: var(--font-sans);
   font-size: clamp(2rem, 4.2vw, 3.15rem);
@@ -116,17 +134,22 @@
 .isan-hero__stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.75rem;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #d5e6da;
+  border-radius: var(--radius-md);
+  padding: 0.65rem 0;
   margin-bottom: var(--space-lg);
+  box-shadow: var(--shadow-sm);
 }
 
 .isan-stat-box {
-  background: rgba(255, 255, 255, 0.9);
-  border: 1px solid #d5e6da;
-  border-radius: var(--radius-md);
-  padding: 0.75rem 0.65rem;
+  padding: 0.2rem 0.65rem;
   text-align: center;
-  box-shadow: var(--shadow-sm);
+  border-right: 1px solid #dce9e0;
+}
+
+.isan-stat-box:last-child {
+  border-right: none;
 }
 
 .isan-stat-box__icon {
@@ -183,6 +206,13 @@
   object-position: center 20%;
 }
 
+.isan-hero__photo-fade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(234, 244, 236, 0.45) 0%, rgba(234, 244, 236, 0) 28%);
+  pointer-events: none;
+}
+
 .isan-hero__ribbon {
   position: absolute;
   right: -18px;
@@ -207,7 +237,7 @@
 
 .isan-grid-top {
   display: grid;
-  grid-template-columns: 0.95fr 1.25fr 1.45fr;
+  grid-template-columns: 0.88fr 1.25fr 1.5fr;
   gap: var(--space-md);
   margin-bottom: var(--space-md);
 }
@@ -259,7 +289,24 @@
   font-size: 0.9rem;
   color: var(--color-text);
   line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.isan-overview__pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
   margin-bottom: var(--space-md);
+}
+
+.isan-overview__pillar-pill {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  background: #e6f4ea;
+  border: 1px solid #cce3d3;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-full);
 }
 
 .isan-overview__points {
@@ -787,6 +834,13 @@
   display: flex;
   align-items: center;
   gap: 0.6rem;
+  padding-right: var(--space-lg);
+  border-right: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.isan-pillar:last-child {
+  padding-right: 0;
+  border-right: none;
 }
 
 .isan-pillar__icon {
@@ -839,6 +893,16 @@
 
   .isan-hero__stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 0.75rem;
+  }
+
+  .isan-stat-box:nth-child(2n) {
+    border-right: none;
+  }
+
+  .isan-pillar {
+    padding-right: 0;
+    border-right: none;
   }
 
   .isan-grid-top,
